@@ -1,5 +1,5 @@
-   0.019089233s  INFO prepare_target{force=false package_id=dds_ping v0.1.0 (/home/amin/code/dds_ping) target="dds_ping"}: cargo::core::compiler::fingerprint: fingerprint error for dds_ping v0.1.0 (/home/amin/code/dds_ping)/Check { test: false }/TargetInner { name: "dds_ping", doc: true, ..: with_path("/home/amin/code/dds_ping/src/main.rs", Edition2021) }
-   0.019105443s  INFO prepare_target{force=false package_id=dds_ping v0.1.0 (/home/amin/code/dds_ping) target="dds_ping"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/dds_ping-40d82a9e84c02163/bin-dds_ping`
+   0.026309501s  INFO prepare_target{force=false package_id=dds_ping v0.1.0 (/home/amin/code/dds_ping) target="dds_ping"}: cargo::core::compiler::fingerprint: fingerprint error for dds_ping v0.1.0 (/home/amin/code/dds_ping)/Check { test: false }/TargetInner { name: "dds_ping", doc: true, ..: with_path("/home/amin/code/dds_ping/src/main.rs", Edition2021) }
+   0.026329539s  INFO prepare_target{force=false package_id=dds_ping v0.1.0 (/home/amin/code/dds_ping) target="dds_ping"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/dds_ping-40d82a9e84c02163/bin-dds_ping`
 
 Caused by:
     No such file or directory (os error 2)
@@ -25,8 +25,8 @@ Stack backtrace:
   17: __libc_start_call_main
   18: __libc_start_main_alias_2
   19: _start
-   0.021473143s  INFO prepare_target{force=false package_id=dust_dds v0.15.0 target="dust_dds"}: cargo::core::compiler::fingerprint: fingerprint error for dust_dds v0.15.0/Check { test: false }/TargetInner { ..: lib_target("dust_dds", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dust_dds-0.15.0/src/lib.rs", Edition2024) }
-   0.021482920s  INFO prepare_target{force=false package_id=dust_dds v0.15.0 target="dust_dds"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/dust_dds-c8a34cf5987d6b3b/lib-dust_dds`
+   0.029353803s  INFO prepare_target{force=false package_id=dust_dds v0.15.0 target="dust_dds"}: cargo::core::compiler::fingerprint: fingerprint error for dust_dds v0.15.0/Check { test: false }/TargetInner { ..: lib_target("dust_dds", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dust_dds-0.15.0/src/lib.rs", Edition2024) }
+   0.029370828s  INFO prepare_target{force=false package_id=dust_dds v0.15.0 target="dust_dds"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/dust_dds-c8a34cf5987d6b3b/lib-dust_dds`
 
 Caused by:
     No such file or directory (os error 2)
@@ -53,8 +53,8 @@ Stack backtrace:
   18: __libc_start_call_main
   19: __libc_start_main_alias_2
   20: _start
-   0.021654237s  INFO prepare_target{force=false package_id=dust_dds_derive v0.15.0 target="dust_dds_derive"}: cargo::core::compiler::fingerprint: fingerprint error for dust_dds_derive v0.15.0/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("dust_dds_derive", ["proc-macro"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dust_dds_derive-0.15.0/src/lib.rs", Edition2024) }
-   0.021659295s  INFO prepare_target{force=false package_id=dust_dds_derive v0.15.0 target="dust_dds_derive"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/dust_dds_derive-b0d064e3356f06a2/lib-dust_dds_derive`
+   0.029655012s  INFO prepare_target{force=false package_id=dust_dds_derive v0.15.0 target="dust_dds_derive"}: cargo::core::compiler::fingerprint: fingerprint error for dust_dds_derive v0.15.0/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("dust_dds_derive", ["proc-macro"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dust_dds_derive-0.15.0/src/lib.rs", Edition2024) }
+   0.029665991s  INFO prepare_target{force=false package_id=dust_dds_derive v0.15.0 target="dust_dds_derive"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/dust_dds_derive-b0d064e3356f06a2/lib-dust_dds_derive`
 
 Caused by:
     No such file or directory (os error 2)
@@ -82,8 +82,8 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
-   0.021756985s  INFO prepare_target{force=false package_id=proc-macro2 v1.0.106 target="proc_macro2"}: cargo::core::compiler::fingerprint: fingerprint error for proc-macro2 v1.0.106/Build/TargetInner { ..: lib_target("proc_macro2", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.106/src/lib.rs", Edition2021) }
-   0.021761236s  INFO prepare_target{force=false package_id=proc-macro2 v1.0.106 target="proc_macro2"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/proc-macro2-68ac43a37df314fd/lib-proc_macro2`
+   0.029814443s  INFO prepare_target{force=false package_id=proc-macro2 v1.0.106 target="proc_macro2"}: cargo::core::compiler::fingerprint: fingerprint error for proc-macro2 v1.0.106/Build/TargetInner { ..: lib_target("proc_macro2", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.106/src/lib.rs", Edition2021) }
+   0.029821277s  INFO prepare_target{force=false package_id=proc-macro2 v1.0.106 target="proc_macro2"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/proc-macro2-68ac43a37df314fd/lib-proc_macro2`
 
 Caused by:
     No such file or directory (os error 2)
@@ -112,8 +112,8 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.021944484s  INFO prepare_target{force=false package_id=quote v1.0.45 target="quote"}: cargo::core::compiler::fingerprint: fingerprint error for quote v1.0.45/Build/TargetInner { ..: lib_target("quote", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/quote-1.0.45/src/lib.rs", Edition2021) }
-   0.021948703s  INFO prepare_target{force=false package_id=quote v1.0.45 target="quote"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/quote-c0827477555a1f79/lib-quote`
+   0.030067395s  INFO prepare_target{force=false package_id=quote v1.0.45 target="quote"}: cargo::core::compiler::fingerprint: fingerprint error for quote v1.0.45/Build/TargetInner { ..: lib_target("quote", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/quote-1.0.45/src/lib.rs", Edition2021) }
+   0.030074352s  INFO prepare_target{force=false package_id=quote v1.0.45 target="quote"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/quote-c0827477555a1f79/lib-quote`
 
 Caused by:
     No such file or directory (os error 2)
@@ -142,8 +142,8 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.022078045s  INFO prepare_target{force=false package_id=syn v2.0.117 target="syn"}: cargo::core::compiler::fingerprint: fingerprint error for syn v2.0.117/Build/TargetInner { ..: lib_target("syn", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-2.0.117/src/lib.rs", Edition2021) }
-   0.022082036s  INFO prepare_target{force=false package_id=syn v2.0.117 target="syn"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/syn-ec45d0b409514f2d/lib-syn`
+   0.030266920s  INFO prepare_target{force=false package_id=syn v2.0.117 target="syn"}: cargo::core::compiler::fingerprint: fingerprint error for syn v2.0.117/Build/TargetInner { ..: lib_target("syn", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-2.0.117/src/lib.rs", Edition2021) }
+   0.030274289s  INFO prepare_target{force=false package_id=syn v2.0.117 target="syn"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/syn-ec45d0b409514f2d/lib-syn`
 
 Caused by:
     No such file or directory (os error 2)
@@ -172,8 +172,38 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.022210624s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="network_interface"}: cargo::core::compiler::fingerprint: fingerprint error for network-interface v2.0.5/Check { test: false }/TargetInner { ..: lib_target("network_interface", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/network-interface-2.0.5/src/lib.rs", Edition2018) }
-   0.022214945s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="network_interface"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/network-interface-b5c8da6c8d888b5c/lib-network_interface`
+   0.030418934s  INFO prepare_target{force=false package_id=xml-rs v0.8.28 target="xml"}: cargo::core::compiler::fingerprint: fingerprint error for xml-rs v0.8.28/Build/TargetInner { ..: lib_target("xml", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xml-rs-0.8.28/src/lib.rs", Edition2021) }
+   0.030425722s  INFO prepare_target{force=false package_id=xml-rs v0.8.28 target="xml"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/xml-rs-5d7cea0873e21e21/lib-xml`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::build_runner::BuildRunner::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: cargo::cli::Exec::exec
+  14: cargo::cli::main
+  15: cargo::main
+  16: std::sys::backtrace::__rust_begin_short_backtrace
+  17: std::rt::lang_start::{{closure}}
+  18: std::rt::lang_start_internal
+  19: main
+  20: __libc_start_call_main
+  21: __libc_start_main_alias_2
+  22: _start
+   0.030530345s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="network_interface"}: cargo::core::compiler::fingerprint: fingerprint error for network-interface v2.0.5/Check { test: false }/TargetInner { ..: lib_target("network_interface", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/network-interface-2.0.5/src/lib.rs", Edition2018) }
+   0.030536894s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="network_interface"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/network-interface-b5c8da6c8d888b5c/lib-network_interface`
 
 Caused by:
     No such file or directory (os error 2)
@@ -201,8 +231,8 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
-   0.022301658s  INFO prepare_target{force=false package_id=libc v0.2.183 target="libc"}: cargo::core::compiler::fingerprint: fingerprint error for libc v0.2.183/Check { test: false }/TargetInner { ..: lib_target("libc", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.183/src/lib.rs", Edition2021) }
-   0.022305519s  INFO prepare_target{force=false package_id=libc v0.2.183 target="libc"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/libc-56081d22b95a135c/lib-libc`
+   0.030667050s  INFO prepare_target{force=false package_id=libc v0.2.183 target="libc"}: cargo::core::compiler::fingerprint: fingerprint error for libc v0.2.183/Check { test: false }/TargetInner { ..: lib_target("libc", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.183/src/lib.rs", Edition2021) }
+   0.030674275s  INFO prepare_target{force=false package_id=libc v0.2.183 target="libc"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/libc-56081d22b95a135c/lib-libc`
 
 Caused by:
     No such file or directory (os error 2)
@@ -231,8 +261,8 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.022476408s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for network-interface v2.0.5/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/network-interface-2.0.5/build.rs", Edition2018) }
-   0.022480764s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/network-interface-a0ccb24cf763410c/run-build-script-build-script-build`
+   0.030930540s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for network-interface v2.0.5/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/network-interface-2.0.5/build.rs", Edition2018) }
+   0.030939121s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/network-interface-a0ccb24cf763410c/run-build-script-build-script-build`
 
 Caused by:
     No such file or directory (os error 2)
@@ -263,8 +293,8 @@ Stack backtrace:
   22: __libc_start_call_main
   23: __libc_start_main_alias_2
   24: _start
-   0.022530787s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for network-interface v2.0.5/Build/TargetInner { ..: custom_build_target("build-script-build", "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/network-interface-2.0.5/build.rs", Edition2018) }
-   0.022533910s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/network-interface-5018dd906e6d11d0/build-script-build-script-build`
+   0.031010295s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for network-interface v2.0.5/Build/TargetInner { ..: custom_build_target("build-script-build", "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/network-interface-2.0.5/build.rs", Edition2018) }
+   0.031015705s  INFO prepare_target{force=false package_id=network-interface v2.0.5 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/network-interface-5018dd906e6d11d0/build-script-build-script-build`
 
 Caused by:
     No such file or directory (os error 2)
@@ -294,8 +324,8 @@ Stack backtrace:
   21: __libc_start_call_main
   22: __libc_start_main_alias_2
   23: _start
-   0.022608945s  INFO prepare_target{force=false package_id=cc v1.2.57 target="cc"}: cargo::core::compiler::fingerprint: fingerprint error for cc v1.2.57/Build/TargetInner { ..: lib_target("cc", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cc-1.2.57/src/lib.rs", Edition2018) }
-   0.022612279s  INFO prepare_target{force=false package_id=cc v1.2.57 target="cc"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/cc-e6e74c9f156ba73b/lib-cc`
+   0.031135945s  INFO prepare_target{force=false package_id=cc v1.2.57 target="cc"}: cargo::core::compiler::fingerprint: fingerprint error for cc v1.2.57/Build/TargetInner { ..: lib_target("cc", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cc-1.2.57/src/lib.rs", Edition2018) }
+   0.031142423s  INFO prepare_target{force=false package_id=cc v1.2.57 target="cc"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/cc-e6e74c9f156ba73b/lib-cc`
 
 Caused by:
     No such file or directory (os error 2)
@@ -326,8 +356,8 @@ Stack backtrace:
   22: __libc_start_call_main
   23: __libc_start_main_alias_2
   24: _start
-   0.022730988s  INFO prepare_target{force=false package_id=thiserror v2.0.18 target="thiserror"}: cargo::core::compiler::fingerprint: fingerprint error for thiserror v2.0.18/Check { test: false }/TargetInner { ..: lib_target("thiserror", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs", Edition2021) }
-   0.022734840s  INFO prepare_target{force=false package_id=thiserror v2.0.18 target="thiserror"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/thiserror-e74d5f469f558372/lib-thiserror`
+   0.031318312s  INFO prepare_target{force=false package_id=thiserror v2.0.18 target="thiserror"}: cargo::core::compiler::fingerprint: fingerprint error for thiserror v2.0.18/Check { test: false }/TargetInner { ..: lib_target("thiserror", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs", Edition2021) }
+   0.031324565s  INFO prepare_target{force=false package_id=thiserror v2.0.18 target="thiserror"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/thiserror-e74d5f469f558372/lib-thiserror`
 
 Caused by:
     No such file or directory (os error 2)
@@ -356,8 +386,8 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.022911124s  INFO prepare_target{force=false package_id=thiserror-impl v2.0.18 target="thiserror_impl"}: cargo::core::compiler::fingerprint: fingerprint error for thiserror-impl v2.0.18/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("thiserror_impl", ["proc-macro"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.18/src/lib.rs", Edition2021) }
-   0.022915971s  INFO prepare_target{force=false package_id=thiserror-impl v2.0.18 target="thiserror_impl"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/thiserror-impl-42bd1a9eb4af79d4/lib-thiserror_impl`
+   0.031565720s  INFO prepare_target{force=false package_id=thiserror-impl v2.0.18 target="thiserror_impl"}: cargo::core::compiler::fingerprint: fingerprint error for thiserror-impl v2.0.18/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("thiserror_impl", ["proc-macro"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.18/src/lib.rs", Edition2021) }
+   0.031574405s  INFO prepare_target{force=false package_id=thiserror-impl v2.0.18 target="thiserror_impl"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/thiserror-impl-42bd1a9eb4af79d4/lib-thiserror_impl`
 
 Caused by:
     No such file or directory (os error 2)
@@ -387,8 +417,8 @@ Stack backtrace:
   21: __libc_start_call_main
   22: __libc_start_main_alias_2
   23: _start
-   0.023013497s  INFO prepare_target{force=false package_id=regex v1.12.3 target="regex"}: cargo::core::compiler::fingerprint: fingerprint error for regex v1.12.3/Check { test: false }/TargetInner { ..: lib_target("regex", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.12.3/src/lib.rs", Edition2021) }
-   0.023017396s  INFO prepare_target{force=false package_id=regex v1.12.3 target="regex"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/regex-30cb9e6355a50696/lib-regex`
+   0.031714693s  INFO prepare_target{force=false package_id=regex v1.12.3 target="regex"}: cargo::core::compiler::fingerprint: fingerprint error for regex v1.12.3/Check { test: false }/TargetInner { ..: lib_target("regex", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.12.3/src/lib.rs", Edition2021) }
+   0.031721153s  INFO prepare_target{force=false package_id=regex v1.12.3 target="regex"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/regex-30cb9e6355a50696/lib-regex`
 
 Caused by:
     No such file or directory (os error 2)
@@ -416,8 +446,8 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
-   0.023108718s  INFO prepare_target{force=false package_id=regex-automata v0.4.14 target="regex_automata"}: cargo::core::compiler::fingerprint: fingerprint error for regex-automata v0.4.14/Check { test: false }/TargetInner { benched: false, ..: lib_target("regex_automata", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-automata-0.4.14/src/lib.rs", Edition2021) }
-   0.023112800s  INFO prepare_target{force=false package_id=regex-automata v0.4.14 target="regex_automata"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/regex-automata-a4f213bba999072a/lib-regex_automata`
+   0.031868079s  INFO prepare_target{force=false package_id=regex-automata v0.4.14 target="regex_automata"}: cargo::core::compiler::fingerprint: fingerprint error for regex-automata v0.4.14/Check { test: false }/TargetInner { benched: false, ..: lib_target("regex_automata", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-automata-0.4.14/src/lib.rs", Edition2021) }
+   0.031874818s  INFO prepare_target{force=false package_id=regex-automata v0.4.14 target="regex_automata"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/regex-automata-a4f213bba999072a/lib-regex_automata`
 
 Caused by:
     No such file or directory (os error 2)
@@ -446,8 +476,8 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.023202316s  INFO prepare_target{force=false package_id=regex-syntax v0.8.10 target="regex_syntax"}: cargo::core::compiler::fingerprint: fingerprint error for regex-syntax v0.8.10/Check { test: false }/TargetInner { ..: lib_target("regex_syntax", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.8.10/src/lib.rs", Edition2021) }
-   0.023205866s  INFO prepare_target{force=false package_id=regex-syntax v0.8.10 target="regex_syntax"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/regex-syntax-9108d6c83fe67736/lib-regex_syntax`
+   0.032001568s  INFO prepare_target{force=false package_id=regex-syntax v0.8.10 target="regex_syntax"}: cargo::core::compiler::fingerprint: fingerprint error for regex-syntax v0.8.10/Check { test: false }/TargetInner { ..: lib_target("regex_syntax", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.8.10/src/lib.rs", Edition2021) }
+   0.032007317s  INFO prepare_target{force=false package_id=regex-syntax v0.8.10 target="regex_syntax"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/regex-syntax-9108d6c83fe67736/lib-regex_syntax`
 
 Caused by:
     No such file or directory (os error 2)
@@ -477,8 +507,8 @@ Stack backtrace:
   21: __libc_start_call_main
   22: __libc_start_main_alias_2
   23: _start
-   0.023284166s  INFO prepare_target{force=false package_id=socket2 v0.5.10 target="socket2"}: cargo::core::compiler::fingerprint: fingerprint error for socket2 v0.5.10/Check { test: false }/TargetInner { ..: lib_target("socket2", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.5.10/src/lib.rs", Edition2021) }
-   0.023287252s  INFO prepare_target{force=false package_id=socket2 v0.5.10 target="socket2"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/socket2-ddcc59cf369eb365/lib-socket2`
+   0.032097609s  INFO prepare_target{force=false package_id=socket2 v0.5.10 target="socket2"}: cargo::core::compiler::fingerprint: fingerprint error for socket2 v0.5.10/Check { test: false }/TargetInner { ..: lib_target("socket2", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.5.10/src/lib.rs", Edition2021) }
+   0.032104285s  INFO prepare_target{force=false package_id=socket2 v0.5.10 target="socket2"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/socket2-ddcc59cf369eb365/lib-socket2`
 
 Caused by:
     No such file or directory (os error 2)
@@ -506,8 +536,8 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
-   0.023358355s  INFO prepare_target{force=false package_id=tracing v0.1.44 target="tracing"}: cargo::core::compiler::fingerprint: fingerprint error for tracing v0.1.44/Check { test: false }/TargetInner { ..: lib_target("tracing", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.44/src/lib.rs", Edition2018) }
-   0.023361827s  INFO prepare_target{force=false package_id=tracing v0.1.44 target="tracing"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/tracing-1c9e37ac6d92a943/lib-tracing`
+   0.032207079s  INFO prepare_target{force=false package_id=tracing v0.1.44 target="tracing"}: cargo::core::compiler::fingerprint: fingerprint error for tracing v0.1.44/Check { test: false }/TargetInner { ..: lib_target("tracing", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.44/src/lib.rs", Edition2018) }
+   0.032212579s  INFO prepare_target{force=false package_id=tracing v0.1.44 target="tracing"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/tracing-1c9e37ac6d92a943/lib-tracing`
 
 Caused by:
     No such file or directory (os error 2)
@@ -535,8 +565,8 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
-   0.023505376s  INFO prepare_target{force=false package_id=tracing-attributes v0.1.31 target="tracing_attributes"}: cargo::core::compiler::fingerprint: fingerprint error for tracing-attributes v0.1.31/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("tracing_attributes", ["proc-macro"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-attributes-0.1.31/src/lib.rs", Edition2018) }
-   0.023509653s  INFO prepare_target{force=false package_id=tracing-attributes v0.1.31 target="tracing_attributes"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/tracing-attributes-177bd0fccb6fc386/lib-tracing_attributes`
+   0.032417814s  INFO prepare_target{force=false package_id=tracing-attributes v0.1.31 target="tracing_attributes"}: cargo::core::compiler::fingerprint: fingerprint error for tracing-attributes v0.1.31/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("tracing_attributes", ["proc-macro"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-attributes-0.1.31/src/lib.rs", Edition2018) }
+   0.032424954s  INFO prepare_target{force=false package_id=tracing-attributes v0.1.31 target="tracing_attributes"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/tracing-attributes-177bd0fccb6fc386/lib-tracing_attributes`
 
 Caused by:
     No such file or directory (os error 2)
@@ -565,8 +595,8 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.023635161s  INFO prepare_target{force=false package_id=tokio v1.50.0 target="tokio"}: cargo::core::compiler::fingerprint: fingerprint error for tokio v1.50.0/Check { test: false }/TargetInner { ..: lib_target("tokio", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.50.0/src/lib.rs", Edition2021) }
-   0.023639035s  INFO prepare_target{force=false package_id=tokio v1.50.0 target="tokio"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/tokio-3f006c716d106b37/lib-tokio`
+   0.032619337s  INFO prepare_target{force=false package_id=tokio v1.50.0 target="tokio"}: cargo::core::compiler::fingerprint: fingerprint error for tokio v1.50.0/Check { test: false }/TargetInner { ..: lib_target("tokio", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.50.0/src/lib.rs", Edition2021) }
+   0.032626391s  INFO prepare_target{force=false package_id=tokio v1.50.0 target="tokio"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/tokio-3f006c716d106b37/lib-tokio`
 
 Caused by:
     No such file or directory (os error 2)
@@ -593,8 +623,8 @@ Stack backtrace:
   18: __libc_start_call_main
   19: __libc_start_main_alias_2
   20: _start
-   0.023921745s  INFO prepare_target{force=false package_id=mio v1.1.1 target="mio"}: cargo::core::compiler::fingerprint: fingerprint error for mio v1.1.1/Check { test: false }/TargetInner { ..: lib_target("mio", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/lib.rs", Edition2021) }
-   0.023926223s  INFO prepare_target{force=false package_id=mio v1.1.1 target="mio"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/mio-a180585b6a651991/lib-mio`
+   0.032962948s  INFO prepare_target{force=false package_id=mio v1.1.1 target="mio"}: cargo::core::compiler::fingerprint: fingerprint error for mio v1.1.1/Check { test: false }/TargetInner { ..: lib_target("mio", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/lib.rs", Edition2021) }
+   0.032969277s  INFO prepare_target{force=false package_id=mio v1.1.1 target="mio"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/mio-a180585b6a651991/lib-mio`
 
 Caused by:
     No such file or directory (os error 2)
@@ -622,8 +652,8 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
-   0.024012260s  INFO prepare_target{force=false package_id=parking_lot v0.12.5 target="parking_lot"}: cargo::core::compiler::fingerprint: fingerprint error for parking_lot v0.12.5/Check { test: false }/TargetInner { ..: lib_target("parking_lot", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot-0.12.5/src/lib.rs", Edition2021) }
-   0.024016102s  INFO prepare_target{force=false package_id=parking_lot v0.12.5 target="parking_lot"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/parking_lot-2cc6615e44ee6c7d/lib-parking_lot`
+   0.033085305s  INFO prepare_target{force=false package_id=parking_lot v0.12.5 target="parking_lot"}: cargo::core::compiler::fingerprint: fingerprint error for parking_lot v0.12.5/Check { test: false }/TargetInner { ..: lib_target("parking_lot", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot-0.12.5/src/lib.rs", Edition2021) }
+   0.033090957s  INFO prepare_target{force=false package_id=parking_lot v0.12.5 target="parking_lot"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/parking_lot-2cc6615e44ee6c7d/lib-parking_lot`
 
 Caused by:
     No such file or directory (os error 2)
@@ -651,8 +681,8 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
-   0.024138908s  INFO prepare_target{force=false package_id=parking_lot_core v0.9.12 target="parking_lot_core"}: cargo::core::compiler::fingerprint: fingerprint error for parking_lot_core v0.9.12/Check { test: false }/TargetInner { ..: lib_target("parking_lot_core", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.9.12/src/lib.rs", Edition2021) }
-   0.024143006s  INFO prepare_target{force=false package_id=parking_lot_core v0.9.12 target="parking_lot_core"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/parking_lot_core-3c653087e265da47/lib-parking_lot_core`
+   0.033257617s  INFO prepare_target{force=false package_id=parking_lot_core v0.9.12 target="parking_lot_core"}: cargo::core::compiler::fingerprint: fingerprint error for parking_lot_core v0.9.12/Check { test: false }/TargetInner { ..: lib_target("parking_lot_core", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.9.12/src/lib.rs", Edition2021) }
+   0.033263191s  INFO prepare_target{force=false package_id=parking_lot_core v0.9.12 target="parking_lot_core"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/parking_lot_core-3c653087e265da47/lib-parking_lot_core`
 
 Caused by:
     No such file or directory (os error 2)
@@ -681,8 +711,8 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.024348932s  INFO prepare_target{force=false package_id=signal-hook-registry v1.4.8 target="signal_hook_registry"}: cargo::core::compiler::fingerprint: fingerprint error for signal-hook-registry v1.4.8/Check { test: false }/TargetInner { ..: lib_target("signal_hook_registry", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/lib.rs", Edition2015) }
-   0.024353525s  INFO prepare_target{force=false package_id=signal-hook-registry v1.4.8 target="signal_hook_registry"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/signal-hook-registry-8535e11632dab707/lib-signal_hook_registry`
+   0.033536216s  INFO prepare_target{force=false package_id=signal-hook-registry v1.4.8 target="signal_hook_registry"}: cargo::core::compiler::fingerprint: fingerprint error for signal-hook-registry v1.4.8/Check { test: false }/TargetInner { ..: lib_target("signal_hook_registry", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/lib.rs", Edition2015) }
+   0.033542340s  INFO prepare_target{force=false package_id=signal-hook-registry v1.4.8 target="signal_hook_registry"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/signal-hook-registry-8535e11632dab707/lib-signal_hook_registry`
 
 Caused by:
     No such file or directory (os error 2)
@@ -710,8 +740,8 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
-   0.024433802s  INFO prepare_target{force=false package_id=errno v0.3.14 target="errno"}: cargo::core::compiler::fingerprint: fingerprint error for errno v0.3.14/Check { test: false }/TargetInner { ..: lib_target("errno", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/errno-0.3.14/src/lib.rs", Edition2018) }
-   0.024437717s  INFO prepare_target{force=false package_id=errno v0.3.14 target="errno"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/errno-60dd13d65cd97098/lib-errno`
+   0.033653953s  INFO prepare_target{force=false package_id=errno v0.3.14 target="errno"}: cargo::core::compiler::fingerprint: fingerprint error for errno v0.3.14/Check { test: false }/TargetInner { ..: lib_target("errno", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/errno-0.3.14/src/lib.rs", Edition2018) }
+   0.033659557s  INFO prepare_target{force=false package_id=errno v0.3.14 target="errno"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/errno-60dd13d65cd97098/lib-errno`
 
 Caused by:
     No such file or directory (os error 2)
@@ -740,8 +770,8 @@ Stack backtrace:
   20: __libc_start_call_main
   21: __libc_start_main_alias_2
   22: _start
-   0.024511768s  INFO prepare_target{force=false package_id=socket2 v0.6.3 target="socket2"}: cargo::core::compiler::fingerprint: fingerprint error for socket2 v0.6.3/Check { test: false }/TargetInner { ..: lib_target("socket2", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.6.3/src/lib.rs", Edition2021) }
-   0.024515109s  INFO prepare_target{force=false package_id=socket2 v0.6.3 target="socket2"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/socket2-7bf43086071351ab/lib-socket2`
+   0.033759423s  INFO prepare_target{force=false package_id=socket2 v0.6.3 target="socket2"}: cargo::core::compiler::fingerprint: fingerprint error for socket2 v0.6.3/Check { test: false }/TargetInner { ..: lib_target("socket2", ["lib"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.6.3/src/lib.rs", Edition2021) }
+   0.033764551s  INFO prepare_target{force=false package_id=socket2 v0.6.3 target="socket2"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/socket2-7bf43086071351ab/lib-socket2`
 
 Caused by:
     No such file or directory (os error 2)
@@ -769,3 +799,86 @@ Stack backtrace:
   19: __libc_start_call_main
   20: __libc_start_main_alias_2
   21: _start
+   0.033863130s  INFO prepare_target{force=false package_id=tokio-macros v2.6.1 target="tokio_macros"}: cargo::core::compiler::fingerprint: fingerprint error for tokio-macros v2.6.1/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("tokio_macros", ["proc-macro"], "/home/amin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-macros-2.6.1/src/lib.rs", Edition2021) }
+   0.033869005s  INFO prepare_target{force=false package_id=tokio-macros v2.6.1 target="tokio_macros"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/tokio-macros-1d793365b7d670b2/lib-tokio_macros`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::build_runner::BuildRunner::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: cargo::cli::Exec::exec
+  13: cargo::cli::main
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace
+  16: std::rt::lang_start::{{closure}}
+  17: std::rt::lang_start_internal
+  18: main
+  19: __libc_start_call_main
+  20: __libc_start_main_alias_2
+  21: _start
+   0.034012948s  INFO prepare_target{force=false package_id=dds_ping v0.1.0 (/home/amin/code/dds_ping) target="dds_ping"}: cargo::core::compiler::fingerprint: fingerprint error for dds_ping v0.1.0 (/home/amin/code/dds_ping)/Check { test: true }/TargetInner { name: "dds_ping", doc: true, ..: with_path("/home/amin/code/dds_ping/src/main.rs", Edition2021) }
+   0.034018360s  INFO prepare_target{force=false package_id=dds_ping v0.1.0 (/home/amin/code/dds_ping) target="dds_ping"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/amin/code/dds_ping/target/debug/.fingerprint/dds_ping-0562ddbc1b7782ef/test-bin-dds_ping`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: cargo::core::compiler::build_runner::BuildRunner::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: cargo::cli::Exec::exec
+  11: cargo::cli::main
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace
+  14: std::rt::lang_start::{{closure}}
+  15: std::rt::lang_start_internal
+  16: main
+  17: __libc_start_call_main
+  18: __libc_start_main_alias_2
+  19: _start
+    Checking regex-syntax v0.8.10
+   Compiling xml-rs v0.8.28
+   Compiling proc-macro2 v1.0.106
+   Compiling cc v1.2.57
+    Checking libc v0.2.183
+   Compiling quote v1.0.45
+   Compiling syn v2.0.117
+    Checking regex-automata v0.4.14
+   Compiling network-interface v2.0.5
+    Checking errno v0.3.14
+    Checking parking_lot_core v0.9.12
+    Checking mio v1.1.1
+    Checking socket2 v0.5.10
+    Checking socket2 v0.6.3
+    Checking signal-hook-registry v1.4.8
+    Checking parking_lot v0.12.5
+    Checking regex v1.12.3
+   Compiling thiserror-impl v2.0.18
+   Compiling tracing-attributes v0.1.31
+   Compiling tokio-macros v2.6.1
+   Compiling dust_dds_derive v0.15.0
+    Checking tokio v1.50.0
+    Checking tracing v0.1.44
+    Checking thiserror v2.0.18
+    Checking dust_dds v0.15.0
+    Checking dds_ping v0.1.0 (/home/amin/code/dds_ping)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.63s
