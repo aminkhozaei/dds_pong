@@ -1,0 +1,8 @@
+[package]
+name = "dds_ping"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+dust_dds = "0.15"
+tokio = { version = "1", features = ["full"] }
